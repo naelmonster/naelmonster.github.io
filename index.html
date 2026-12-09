@@ -235,7 +235,8 @@
 const PERIODS = [
   { from: '0000-00-00', faction: '서부', artifactTime: '22:30', nahmaTime: '22:30', artifactServer: '이스할겐 (동부)', sigongServer: '바이젤' },
   { from: '2026-11-18', faction: '동부', artifactTime: '23:00', nahmaTime: '23:00', artifactServer: '무닌', sigongServer: '코치룽', artColor: '#4A8DF8', sigColor: '#7FC4FF' },
-  { from: '2026-11-25', faction: '동부', artifactTime: '23:00', nahmaTime: '23:00', artifactServer: '네자칸', sigongServer: '메스람타에다', artColor: '#4A8DF8', sigColor: '#7FC4FF' }
+  { from: '2026-11-25', faction: '동부', artifactTime: '23:00', nahmaTime: '23:00', artifactServer: '네자칸', sigongServer: '메스람타에다', artColor: '#4A8DF8', sigColor: '#7FC4FF' },
+  { from: '2026-12-09', faction: '동부', artifactTime: '22:00', nahmaTime: '22:00', artifactServer: '프레기온', sigongServer: '카이시넬', artColor: '#4A8DF8', sigColor: '#7FC4FF' }
 ];
 function cfgFor(key) { let c = PERIODS[0]; for (const p of PERIODS) if (key >= p.from) c = p; return c; }
 function mainsFor(c) {
